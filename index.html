@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISHA BARLYBAY | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f7f5ef;
+            color: #263b32;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 25px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #dddcd3;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #263b32;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            padding: 100px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .tag {
+            color: #a17c52;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+            font-weight: normal;
+        }
+
+        h1 span {
+            color: #9b7956;
+            font-style: italic;
+        }
+
+        .hero p {
+            max-width: 550px;
+            font-size: 18px;
+            color: #68766d;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .about {
+            background-color: #e9ede5;
+        }
+
+        .about p {
+            max-width: 750px;
+            font-size: 17px;
+            color: #56645b;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 30px;
+            border: 1px solid #e5e2d9;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card-number {
+            color: #a17c52;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #718077;
+            font-size: 15px;
+        }
+
+        .contact {
+            background: #263b32;
+            color: #f7f5ef;
+            text-align: center;
+        }
+
+        .contact p {
+            margin-bottom: 20px;
+            color: #c5d0c7;
+        }
+
+        .contact a {
+            color: #d8b990;
+            font-size: 18px;
+            text-decoration: none;
+            border-bottom: 1px solid #d8b990;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            background: #1d3028;
+            color: #aebbb1;
+            font-size: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                min-height: 65vh;
+                padding: 70px 8%;
+            }
+
+            section {
+                padding: 60px 8%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">AB.</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="tag">Economics Student · Future Entrepreneur</div>
+            <h1>Hello, I'm<br><span>Aisha Barlybay.</span></h1>
+            <p>
+                An ambitious and creative student with a passion for learning,
+                exploring new ideas, and turning big dreams into reality.
+                Welcome to my personal portfolio.
+            </p>
+        </div>
+
+        <section class="about" id="about">
+            <h2 class="section-title">A little about me.</h2>
+            <p>
+                I am an Economics student at KIMEP University, interested in
+                business, entrepreneurship, creativity, and personal growth.
+                I believe that understanding economics is an important step
+                toward building something meaningful. One of my biggest
+                dreams is to create and lead a successful company of my own.
+                I am always looking for opportunities to develop my skills,
+                gain experience, and challenge myself.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">What I bring to the table.</h2>
+            <p>Some of my skills, experiences, and achievements.</p>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="card-number">01 / CREATIVE</div>
+                    <h3>Filmmaking & Video Editing</h3>
+                    <p>
+                        Experience in creative filmmaking projects,
+                        video editing, visual storytelling, and
+                        bringing ideas to life through film.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">02 / LEADERSHIP</div>
+                    <h3>Teamwork & Motivation</h3>
+                    <p>
+                        Strong interest in collaboration, creative
+                        thinking, communication, and leading
+                        command motivating others.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">03 / ACHIEVEMENTS</div>
+                    <h3>Academic Excellence</h3>
+                    <p>
+                        Graduated with a Gold Honors Certificate
+                        and achieved an IELTS score of 7.0.
+                        Always motivated to keep learning.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="section-title">Let's connect.</h2>
+            <p>Have an opportunity or just want to say hello?</p>
+            <a href="mailto:aisha.barlybay@kimep.kz">
+                aisha.barlybay@kimep.kz
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Aisha Barlybay. All rights reserved.
+    </footer>
+
+</body>
+</html>
