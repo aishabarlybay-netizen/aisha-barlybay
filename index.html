@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>AISHA BARLYBAY | Personal Portfolio</title>
 
     <style>
@@ -11,6 +12,10 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -39,6 +44,10 @@
             color: #263b32;
             margin-left: 25px;
             font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a17c52;
         }
 
         .hero {
@@ -85,6 +94,8 @@
             margin-bottom: 30px;
         }
 
+        /* ABOUT */
+
         .about {
             background-color: #e9ede5;
         }
@@ -94,6 +105,8 @@
             font-size: 17px;
             color: #56645b;
         }
+
+        /* EXPERIENCE */
 
         .cards {
             display: grid;
@@ -129,6 +142,68 @@
             font-size: 15px;
         }
 
+        /* PROJECTS */
+
+        .projects {
+            background-color: #e9ede5;
+        }
+
+        .projects-intro {
+            max-width: 700px;
+            color: #56645b;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid #e5e2d9;
+            transition: transform 0.3s;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #f1f0ec;
+            display: block;
+            padding: 10px;
+        }
+
+        .project-info {
+            padding: 25px;
+        }
+
+        .project-number {
+            color: #a17c52;
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .project-info h3 {
+            font-size: 22px;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+
+        .project-info p {
+            color: #718077;
+            font-size: 15px;
+        }
+
+        /* CONTACT */
+
         .contact {
             background: #263b32;
             color: #f7f5ef;
@@ -147,6 +222,8 @@
             border-bottom: 1px solid #d8b990;
         }
 
+        /* FOOTER */
+
         footer {
             padding: 20px;
             text-align: center;
@@ -155,18 +232,18 @@
             font-size: 12px;
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
+        /* MOBILE VERSION */
 
-        @media (max-width: 600px) {
+        @media (max-width: 700px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
             }
 
             nav a {
-                margin: 0 8px;
+                margin: 0 7px;
+                font-size: 13px;
             }
 
             .hero {
@@ -177,90 +254,251 @@
             section {
                 padding: 60px 8%;
             }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card img {
+                height: auto;
+                max-height: 300px;
+            }
         }
+
     </style>
 </head>
 
 <body>
 
+    <!-- HEADER -->
+
     <header>
+
         <div class="logo">AB.</div>
+
         <nav>
             <a href="#about">About</a>
             <a href="#skills">Experience</a>
+            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
     <main>
+
+        <!-- HOME -->
+
         <div class="hero">
-            <div class="tag">Economics Student · Future Entrepreneur</div>
-            <h1>Hello, I'm<br><span>Aisha Barlybay.</span></h1>
+
+            <div class="tag">
+                Economics Student · Future Entrepreneur
+            </div>
+
+            <h1>
+                Hello, I'm<br>
+                <span>Aisha Barlybay.</span>
+            </h1>
+
             <p>
-                An ambitious and creative student with a passion for learning,
-                exploring new ideas, and turning big dreams into reality.
-                Welcome to my personal portfolio.
+                An ambitious and creative student with a passion
+                for learning, exploring new ideas, and turning
+                big dreams into reality. Welcome to my personal portfolio.
             </p>
+
         </div>
 
+        <!-- ABOUT ME -->
+
         <section class="about" id="about">
-            <h2 class="section-title">A little about me.</h2>
+
+            <h2 class="section-title">
+                A little about me.
+            </h2>
+
             <p>
-                I am an Economics student at KIMEP University, interested in
-                business, entrepreneurship, creativity, and personal growth.
-                I believe that understanding economics is an important step
-                toward building something meaningful. One of my biggest
-                dreams is to create and lead a successful company of my own.
-                I am always looking for opportunities to develop my skills,
-                gain experience, and challenge myself.
+                I am an Economics student at KIMEP University,
+                interested in business, entrepreneurship,
+                creativity, and personal growth.
+
+                I believe that understanding economics is an
+                important step toward building something meaningful.
+                One of my biggest dreams is to create and lead
+                a successful company of my own.
+
+                I am always looking for opportunities to develop
+                my skills, gain experience, and challenge myself.
             </p>
+
         </section>
 
+        <!-- EXPERIENCE AND SKILLS -->
+
         <section id="skills">
-            <h2 class="section-title">What I bring to the table.</h2>
-            <p>Some of my skills, experiences, and achievements.</p>
+
+            <h2 class="section-title">
+                What I bring to the table.
+            </h2>
+
+            <p>
+                Some of my skills, experiences, and achievements.
+            </p>
 
             <div class="cards">
+
                 <div class="card">
-                    <div class="card-number">01 / CREATIVE</div>
+
+                    <div class="card-number">
+                        01 / CREATIVE
+                    </div>
+
                     <h3>Filmmaking & Video Editing</h3>
+
                     <p>
                         Experience in creative filmmaking projects,
                         video editing, visual storytelling, and
                         bringing ideas to life through film.
                     </p>
+
                 </div>
 
                 <div class="card">
-                    <div class="card-number">02 / LEADERSHIP</div>
+
+                    <div class="card-number">
+                        02 / LEADERSHIP
+                    </div>
+
                     <h3>Teamwork & Motivation</h3>
+
                     <p>
-                        Strong interest in collaboration, creative
-                        thinking, communication, and leading
-                        command motivating others.
+                        Strong interest in collaboration,
+                        creative thinking, communication,
+                        and motivating others.
                     </p>
+
                 </div>
 
                 <div class="card">
-                    <div class="card-number">03 / ACHIEVEMENTS</div>
+
+                    <div class="card-number">
+                        03 / ACHIEVEMENTS
+                    </div>
+
                     <h3>Academic Excellence</h3>
+
                     <p>
                         Graduated with a Gold Honors Certificate
                         and achieved an IELTS score of 7.0.
                         Always motivated to keep learning.
                     </p>
+
                 </div>
+
             </div>
+
         </section>
 
+        <!-- MY PROJECTS -->
+
+        <section class="projects" id="projects">
+
+            <h2 class="section-title">
+                My Projects.
+            </h2>
+
+            <p class="projects-intro">
+                Here are some of my academic and practical projects.
+                I enjoy exploring new tools, developing technical
+                skills, and applying my knowledge to real-world tasks.
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 1 -->
+
+                <div class="project-card">
+
+                    <img
+                        src="sql-dashboard.webp"
+                        alt="SQL Database Dashboard"
+                    >
+
+                    <div class="project-info">
+
+                        <div class="project-number">
+                            01 / SQL & DATABASES
+                        </div>
+
+                        <h3>SQL Database Dashboard</h3>
+
+                        <p>
+                            Working with relational databases,
+                            exploring Customers, Orders and Products
+                            tables, and using SQL queries to analyze
+                            business data and calculate revenue.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 2 -->
+
+                <div class="project-card">
+
+                    <img
+                        src="orders.webp"
+                        alt="Last Month's Orders spreadsheet"
+                    >
+
+                    <div class="project-info">
+
+                        <div class="project-number">
+                            02 / DATA ORGANIZATION
+                        </div>
+
+                        <h3>Last Month's Orders</h3>
+
+                        <p>
+                            Organizing and analyzing business
+                            transactions, customer information,
+                            cities, order amounts, and returned
+                            orders in a structured spreadsheet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
         <section class="contact" id="contact">
-            <h2 class="section-title">Let's connect.</h2>
-            <p>Have an opportunity or just want to say hello?</p>
+
+            <h2 class="section-title">
+                Let's connect.
+            </h2>
+
+            <p>
+                Have an opportunity or just want to say hello?
+            </p>
+
             <a href="mailto:aisha.barlybay@kimep.kz">
                 aisha.barlybay@kimep.kz
             </a>
+
         </section>
+
     </main>
+
+    <!-- FOOTER -->
 
     <footer>
         © 2026 Aisha Barlybay. All rights reserved.
@@ -268,3 +506,4 @@
 
 </body>
 </html>
+
